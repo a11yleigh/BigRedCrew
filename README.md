@@ -1,5 +1,5 @@
 # Driveline PULSE Sensor Statistics & Data Analysis
-# Six Sigma Black Belt Project
+## Six Sigma Black Belt Project
 
 # Team Big Red Crew: Alexis Staveski, Ally Schwartz, Collin Shiang, Sophi Ramirez, Vedant Chavan
 # SYSEN 5300, Cornell University
